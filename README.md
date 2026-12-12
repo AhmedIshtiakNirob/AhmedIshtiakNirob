@@ -70,7 +70,7 @@ Veterinary Science & Animal Husbandry | One Health | Antimicrobial Resistance
 * Bovine Spongiform Encephalopathy (BSE) in Meat: Risks, Detection, and Management. *Advances in Sustainable Meat Technology*, Ch. 12, CRC Press, 2026. [DOI](https://doi.org/10.1201/9781003689560-14)
 
 <details>
-<summary><b>📝 Manuscripts Under Review (3) & 🖼️ Poster Presentations (3)</b></summary>
+<summary><b>📝 Manuscripts Under Review (3) & 🎤 Scientific Presentations (4: 3 Poster · 1 Oral)</b></summary>
 
 <br>
 
@@ -78,6 +78,9 @@ Veterinary Science & Animal Husbandry | One Health | Antimicrobial Resistance
 * Global Prevalence of Rift Valley Fever (RVF) from 2010–2025: A Systematic Review and Meta-analysis — *co-first author*
 * Developing a Natural Product-based Bioactive Wound Dressing with Antimicrobial and Anti-inflammatory Healing Potential from *Bombax ceiba* Root Extract
 * Elucidation of Efficacy of Available Newcastle Disease Vaccines Through Unique Cloacal Route
+
+**Oral (presenting author)**
+* In Silico Design of an mRNA Vaccine Candidate Against Porcine Getah Virus Targeting the E2 Envelope Protein — Veterinary Vaccine Conference, LRI, Dhaka, 2026
 
 **Posters (presenting author)**
 * Meteorological Determinants and Spatiotemporal Dynamics of Foot-and-Mouth Disease in Bangladesh (2017–2023): Insights from Machine Learning Forecasting — 3rd International Poster Competition for Young Researchers, 2025

@@ -22,9 +22,40 @@ Veterinary Science & Animal Husbandry | One Health | Antimicrobial Resistance
 
 ### 🎤 Conference Experience
 
-**Oral Presenter** · Veterinary Vaccine Conference 2026<br>
-Livestock Research Institute (LRI), Mohakhali, Dhaka · December 2026
-* Presented *In Silico Design of an mRNA Vaccine Candidate Against Porcine Getah Virus Targeting the E2 Envelope Protein* in Technical Session I.
+#### Oral Presentation · Veterinary Vaccine Conference 2026
+
+**In Silico Design of an mRNA Vaccine Candidate Against Porcine Getah Virus Targeting the E2 Envelope Protein**
+
+| | |
+|---|---|
+| **Role** | Presenting Author |
+| **Date** | 12 December 2026 |
+| **Session** | Technical Session I (Oral Presentation) |
+| **Sub-theme** | Next-Generation Vaccine Technologies and Innovations |
+| **Conference theme** | Vaccination for Sustainable Livestock Production and Global Market Access |
+| **Organizer & venue** | Livestock Research Institute (LRI), Mohakhali, Dhaka |
+
+**Why it matters:** Getah virus is a re-emerging, mosquito-borne alphavirus that causes diarrhoea in piglets and reproductive losses in sows, with no USDA-approved subunit, DNA or mRNA vaccine.
+
+**What the study did:**
+* 🧬 Screened the E2 protein for MHC-I, MHC-II and linear B-cell epitopes
+* 🧩 Built a 233-amino-acid multi-epitope mRNA vaccine candidate, *Getah_Vax*
+* 🔬 Predicted and validated its 3D structure, then docked it with TLR-2 and TLR-4
+* 💻 Ran 100 ns molecular dynamics simulation, immune simulation, codon optimisation and in silico cloning
+
+**Takeaway:** a computational candidate for experimental evaluation. Safety and efficacy are not yet established.
+
+**Authors:** Samip Sapkota, Md Afiqul Islam Rahi, Tawsif Al Arian, Prajwal Bhandari, Ritu Chalise, **Ahmed Ishtiak Nirob**, Delower Hossain & Md Jisan Ahmed
+
+<p align="center">
+  <img src="https://ahmedishtiaknirob.github.io/assets/vvc2026/presenting.jpg" width="90%" alt="Presenting at Veterinary Vaccine Conference 2026">
+</p>
+<p align="center">
+  <img src="https://ahmedishtiaknirob.github.io/assets/vvc2026/speaking.jpg" width="56%" alt="Speaking at the conference">
+  <img src="https://ahmedishtiaknirob.github.io/assets/vvc2026/certificate-handover.jpg" width="33%" alt="Receiving the conference certificate">
+</p>
+
+📑 [View slides](https://ahmedishtiaknirob.github.io/assets/vvc2026/slides.pdf) · 📄 [Printed abstract](https://ahmedishtiaknirob.github.io/assets/vvc2026/abstract.jpg) · 🏅 [Certificate](https://ahmedishtiaknirob.github.io/assets/vvc2026/certificate.jpg)
 
 ---
 
